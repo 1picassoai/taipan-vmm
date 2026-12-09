@@ -1,0 +1,29 @@
+TAIPAN VMM PROPRIETARY SOFTWARE LICENSE
+Copyright (c) 2026 Dataverse Consulting Ltd (Registered in UK, Company #15742967)
+All rights reserved.
+
+1. GRANT OF LICENSE
+   - Free Tier: You may install and use the distributed Taipan VMM binaries free of
+     charge within the built-in Free Tier limits (+8 GiB permanent overflow and
+     evaluation trial sessions) for personal, educational, and evaluation use.
+   - Creator (PRO) & Studio/Enterprise (MAX): Subject to an active paid license key
+     issued by Dataverse Consulting Ltd, you are granted a non-exclusive,
+     non-transferable license to run Taipan VMM commercially on the authorized number
+     of workstations or nodes.
+
+2. RESTRICTIONS
+   You may NOT:
+   - Reverse engineer, decompile, disassemble, or attempt to extract the proprietary
+     implementation or signing keys of Taipan VMM binaries.
+   - Circumvent, disable, or tamper with license validation or usage caps.
+   - Redistribute, resell, sublicense, or repackage Taipan VMM binaries without prior
+     written permission from Dataverse Consulting Ltd.
+
+3. PRIVACY & OFFLINE OPERATION
+   Taipan VMM operates locally on your machine with offline cryptographic license
+   verification and collects zero prompt, model, or telemetry data.
+
+4. DISCLAIMER
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+Licensing & commercial inquiries: vinn.joseph@Juvina.onmicrosoft.com
