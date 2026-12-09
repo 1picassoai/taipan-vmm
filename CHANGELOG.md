@@ -1,7 +1,7 @@
 # Changelog
 
 ## v1.1.0 — 2026-12-09
-- **Expanded Permanent Free Tier:** Increased permanent free GPU overflow cap from `2 GiB` to **`+8 GiB` forever** (doubles an 8 GB GPU to 16 GB permanently at £0), while retaining 3 full-speed `64 GiB` evaluation sessions (10 minutes each) for 60 GB+ models.
+- **Simple Free Forever Tier (`≤ 24 GB`):** Anything up to `24 GB` now runs **100% free forever** with zero timers or session caps across Apple Silicon Metal, NVIDIA CUDA 12/13, and Vulkan 1.3. Larger `> 24 GB` frontier models include 3 full-speed `64 GiB` evaluation sessions out of the box.
 - **Unified Support Contact:** Updated runtime banners and package metadata to `vinn.joseph@Juvina.onmicrosoft.com`.
 - **All 3 GPU APIs Included:** Native Apple Silicon Metal (`.dmg` / `.pkg`), NVIDIA CUDA 12/13 + Vulkan 1.3 (`.deb` / `.tar.gz`).
 

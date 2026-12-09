@@ -4,12 +4,12 @@ All rights reserved.
 
 1. GRANT OF LICENSE
    - Free Tier: You may install and use the distributed Taipan VMM binaries free of
-     charge within the built-in Free Tier limits (+8 GiB permanent overflow and
-     evaluation trial sessions) for personal, educational, and evaluation use.
-   - Creator (PRO) & Studio/Enterprise (MAX): Subject to an active paid license key
-     issued by Dataverse Consulting Ltd, you are granted a non-exclusive,
-     non-transferable license to run Taipan VMM commercially on the authorized number
-     of workstations or nodes.
+     charge within the built-in Free Tier limits (free forever for workloads up to
+     24 GB, plus evaluation trial sessions for larger workloads) for personal,
+     educational, and evaluation use.
+   - Workstation, Team & Enterprise Keys: Subject to an active license key issued
+     by Dataverse Consulting Ltd, you are granted a non-exclusive, non-transferable
+     license to run Taipan VMM commercially on the authorized workstations or nodes.
 
 2. RESTRICTIONS
    You may NOT:

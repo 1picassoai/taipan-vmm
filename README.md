@@ -4,7 +4,7 @@
 
 [![Release](https://img.shields.io/badge/release-v1.1.0-34d399?style=flat-square)](https://github.com/1picassoai/taipan-vmm/releases/latest)
 [![Platforms](https://img.shields.io/badge/platforms-Apple%20Silicon%20%7C%20Linux%20%7C%20WSL2-38bdf8?style=flat-square)](#download--install)
-[![License](https://img.shields.io/badge/license-Free%20%2B8%20GiB%20%7C%20Offline%20PRO-fde68a?style=flat-square)](#licensing--pricing)
+[![Free Tier](https://img.shields.io/badge/free%20forever-anything%20%E2%89%A4%2024%20GB-fde68a?style=flat-square)](#free-tier--licensing)
 
 ---
 
@@ -50,13 +50,13 @@ Prefix any GPU server or Python command with `taipan-run`:
 taipan-run --vram-cap 16G --ram-cap 64G vllm serve Qwen/Qwen4-35B-A3B-FP8
 
 # Ollama / llama.cpp
-taipan-run ollama run qwen4:35b
+taipan-run ollama run <model>
 
 # Any PyTorch GPU script
 taipan-run python infer.py
 ```
 
-Activating an offline PRO / Team license key (zero internet required):
+Activating an offline workstation or team license key (zero internet required):
 ```bash
 export TAIPAN_LICENSE_KEY="TPV1-PRO-..."
 taipan-run vllm serve Qwen/Qwen4-35B-A3B-FP8
@@ -64,19 +64,11 @@ taipan-run vllm serve Qwen/Qwen4-35B-A3B-FP8
 
 ---
 
-## 💳 Licensing & Pricing
+## 🆓 Free Tier & Licensing
 
-Taipan VMM is **100% local, offline software** with cryptographically signed offline license keys (zero cloud lock-in, zero telemetry):
-
-| Tier | Price | What's Included |
-|---|---|---|
-| **Free Tier** | **£0 forever** | **+8 GiB permanent free GPU overflow forever** *(doubles an 8 GB GPU to 16 GB!)* + **3 full-speed 64 GiB evaluation sessions** (10 min each) on Mac & NVIDIA PC |
-| **Creator (PRO)** | **£6 / month** | Unlimited **64 GiB+** acceleration on 16 GB–24 GB+ GPUs, 100% offline signed key, commercial rights → **[Subscribe via Stripe](https://buy.stripe.com/aFa00k6Zi4s480ObLq3oA03)** |
-| **Team & Lab (MAX)** | **£49 / month** | **5 air-gapped offline workstation keys** (up to 512 GiB virtual pool) — built for engineering, cybersecurity, red-team & NDA environments |
-| **Enterprise / Cloud Fleet** | **Custom** | Run 60 GB–120 GB+ models on `$0.25/hr` 16 GB nodes instead of `$2.50/hr` 80 GB H100s — slash GPU bills by 80%+ |
-
-- **Subscribe Creator (`£6/mo`):** [https://buy.stripe.com/aFa00k6Zi4s480ObLq3oA03](https://buy.stripe.com/aFa00k6Zi4s480ObLq3oA03)
-- **Team, Enterprise, or Bigger Models (`70B–405B`):** Email **`vinn.joseph@Juvina.onmicrosoft.com`**
+- **Free Forever:** Anything up to **24 GB** runs **100% free forever** on 8 GB–16 GB GPUs & Apple Silicon Macs — zero timers, zero signup, zero telemetry.
+- **Bigger Models (`> 24 GB` up to `64 GB`):** Includes **3 full-speed evaluation sessions** (10 min each) out of the box so you can benchmark large frontier models on your own hardware.
+- **Continuous Large Models (`30 GB–512 GB`), Teams & Cloud Fleets:** For offline workstation, studio, or enterprise keys, email **`vinn.joseph@Juvina.onmicrosoft.com`**.
 
 ---
 
