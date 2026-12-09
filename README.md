@@ -5,6 +5,10 @@
 [![Release](https://img.shields.io/badge/release-v1.1.0-34d399?style=flat-square)](https://github.com/1picassoai/taipan-vmm/releases/latest)
 [![Platforms](https://img.shields.io/badge/platforms-Apple%20Silicon%20%7C%20Linux%20%7C%20WSL2-38bdf8?style=flat-square)](#download--install)
 [![Free Tier](https://img.shields.io/badge/free%20forever-anything%20%E2%89%A4%2024%20GB-fde68a?style=flat-square)](#free-tier--licensing)
+[![Live Speed Race](https://img.shields.io/badge/Live%2016%20GB%20GPU%20Demo-taipan--vmm.juvina.ai-a78bfa?style=flat-square)](https://taipan-vmm.juvina.ai)
+
+> **Don't believe benchmarks? Race our live 16 GB GPU running a full 60.2 GB LLM right in your browser (zero signup):**  
+> 👉 **[https://taipan-vmm.juvina.ai](https://taipan-vmm.juvina.ai)**
 
 ---
 
