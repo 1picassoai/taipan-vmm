@@ -72,7 +72,8 @@ taipan-run vllm serve Qwen/Qwen4-35B-A3B-FP8
 
 - **Free Forever:** Anything up to **24 GB** runs **100% free forever** on 8 GB–16 GB GPUs & Apple Silicon Macs — zero timers, zero signup, zero telemetry.
 - **Bigger Models (`> 24 GB` up to `64 GB`):** Includes **3 full-speed evaluation sessions** (10 min each) out of the box so you can benchmark large frontier models on your own hardware. After the 3 evaluation sessions, an offline license key must be purchased to continue running models over 24 GB.
-- **Continuous Large Models (`30 GB–512 GB`), Teams & Cloud Fleets:** For offline workstation, studio, or enterprise keys, email **`vinn.joseph@Juvina.onmicrosoft.com`**.
+- **Solo License:** **£10/month (incl. VAT)** for 1 personal workstation (100% offline key — email **`vinn.joseph@Juvina.onmicrosoft.com`** to purchase).
+- **Teams & Enterprise (`30 GB–512 GB`):** Per-seat licensing for developer workstations, or per-GPU / per-node volume licensing for server clusters & fleets — email **`vinn.joseph@Juvina.onmicrosoft.com`**.
 
 ---
 
